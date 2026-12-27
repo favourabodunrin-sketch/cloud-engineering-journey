@@ -9,3 +9,10 @@ I am learning Cloud Engineering and DevOps.
 - Master AWS fundamentals
 - Learn Git and GitHub
 - Build practical DevOps projects
+## What I Learned
+
+1. Git is a version control system.
+2. A repository stores project history.
+3. A commit records a snapshot.
+4. Git status shows the state of files.
+5. GitHub hosts Git repositories online.
