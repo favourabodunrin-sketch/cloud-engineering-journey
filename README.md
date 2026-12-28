@@ -26,3 +26,12 @@ Today, I learned how to:
 - Configure a remote repository.
 - Push commits to GitHub.
 - Understand the Git workflow.
+## Day 5 - Git Branches
+
+Today I learned how to create and switch between Git branches.
+
+A branch allows developers to work on changes separately without directly affecting the main branch.
+
+Command used:
+
+git switch -c learning-branches
