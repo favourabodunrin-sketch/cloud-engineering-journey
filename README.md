@@ -16,6 +16,7 @@ I am learning Cloud Engineering and DevOps.
 3. A commit records a snapshot.
 4. Git status shows the state of files.
 5. GitHub hosts Git repositories online.
+6. Chatgpt is my main instructor
 ## Day 3 - GitHub
 
 Today, I learned how to:
