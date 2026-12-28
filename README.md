@@ -16,3 +16,12 @@ I am learning Cloud Engineering and DevOps.
 3. A commit records a snapshot.
 4. Git status shows the state of files.
 5. GitHub hosts Git repositories online.
+## Day 3 - GitHub
+
+Today, I learned how to:
+
+- Create a GitHub repository.
+- Connect a local Git repository to GitHub.
+- Configure a remote repository.
+- Push commits to GitHub.
+- Understand the Git workflow.
