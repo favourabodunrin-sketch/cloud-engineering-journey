@@ -35,3 +35,33 @@ A branch allows developers to work on changes separately without directly affect
 Command used:
 
 git switch -c learning-branches
+
+# My Cloud Engineering Journey
+
+## About This Repository
+
+This repository documents my practical journey
+towards becoming a Junior DevOps Engineer.
+
+## Skills I Am Learning
+
+- Linux
+- Git and GitHub
+- Networking
+- AWS
+- Docker
+- CI/CD
+- Terraform
+
+## Tools
+
+- macOS Terminal
+- Visual Studio Code
+- Git
+- GitHub
+
+## Current Progress
+
+Learning Git commands, branching, pull requests
+and Markdown documentation.
+I am building practical DevOps projects.
